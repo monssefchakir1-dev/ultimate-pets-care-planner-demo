@@ -1,0 +1,16 @@
+---
+description: Ultimate Pets Demo — identity and isolation
+alwaysApply: true
+---
+
+# Ultimate Pets Care Planner — Demo
+
+- Local: `~/AI_Projects/ultimate-pets-care-planner-demo`
+- GitHub: `monssefchakir1-dev/ultimate-pets-care-planner-demo`
+- Vercel: `the-ultimate-pets-care-demo`
+- URL: https://the-ultimate-pets-care-demo.vercel.app
+- Edition: **Demo** (change limits + Etsy CTA — not Full)
+- Never copy changes into the Full app unless explicitly requested
+- Do not reintroduce Full license-gate files unless asked
+- After eligible changes: build → commit → push → verify Vercel
+- Author: `Monssef Chakir <monssefchakir1@gmail.com>`
