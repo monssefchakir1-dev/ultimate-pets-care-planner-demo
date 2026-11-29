@@ -9,3 +9,6 @@ license-codes*
 LICENSE-CODES*
 .tmp-*
 tsconfig.tsbuildinfo
+
+# Local until gh auth has workflow scope
+.github/workflows/
